@@ -79,7 +79,7 @@ class SiddharthSharma:
         self.name        = "Siddharth Sharma"
         self.alias       = "sidd-sharma22"
         self.education   = "B.Tech CSE @ IIIT Kottayam  (2024 – 2028)  |  CGPA: 7.69"
-        self.location    = "India 🇮🇳  (Bhind, MP → Kottayam, KL)"
+        self.location    = "Gwalior, MP → Kottayam, KL"
         self.portfolio   = "https://sidd-devfolio.vercel.app/"
 
         self.currently_working_on = [
@@ -91,14 +91,14 @@ class SiddharthSharma:
             "Edge AI · TinyML Deployment · Model Compression for MCUs"
         ]
         self.projects = {
-            "Khatu Shyam B2B Catalogue": "Next.js · React · Tailwind · Vercel  [Live 🚀]",
-            "File Compression CLI Tool":  "C · Huffman Coding · DSA  [GitHub 🔗]"
+            "Khatu Shyam B2B Catalogue": "Next.js · React · Tailwind · Vercel",
+            "File Compression CLI Tool":  "C++ · Huffman Coding · DSA"
         }
         self.achievements = [
             "JEE Mains 2024 — 96.46 Percentile (Top 4% nationally)",
-            "Google Cloud Generative AI Academy (2025)",
             "Sub-Lead @ Chitrachaya — Photography & Videography Club",
-            "Gold Medal — MP Tourism Quiz · 1st Place Inter-School Debate"
+            "Gold Medalist in MP Tourism Quiz",
+            "1st Place Inter-School Debate"
         ]
         self.languages = ["English (Professional)", "Hindi (Native)", "German (A1, CEFR)"]
 
