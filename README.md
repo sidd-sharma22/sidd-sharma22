@@ -64,7 +64,6 @@
 &nbsp;
 <img src="https://img.shields.io/badge/CGPA-7.69-a78bfa?style=for-the-badge&logo=graduation-cap" />
 &nbsp;
-<img src="https://img.shields.io/badge/JEE_2024-96.46_Percentile-ff9f43?style=for-the-badge" />
 
 </div>
 
