@@ -47,7 +47,7 @@
       </a>
     </td>
     <td align="center" width="80">
-      <a href="https://sidd-devfolio.vercel.app/">
+      <a href="https://www.sidolio.me">
         <img src="https://img.icons8.com/3d-fluency/64/web.png" width="48" height="48" alt="Portfolio"/>
         <br/><sub><b>Portfolio</b></sub>
       </a>
