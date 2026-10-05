@@ -80,7 +80,7 @@ class SiddharthSharma:
         self.alias       = "sidd-sharma22"
         self.education   = "B.Tech CSE @ IIIT Kottayam  (2024 – 2028)  |  CGPA: 7.69"
         self.location    = "Gwalior, MP → Kottayam, KL"
-        self.portfolio   = "https://sidd-devfolio.vercel.app/"
+        self.portfolio   = "https://www.sidolio.me"
 
         self.currently_working_on = [
             "Research Intern @ ABV-IIITM Gwalior — TinyML-based IDS for IoT/WSN (Smart Cities)",
