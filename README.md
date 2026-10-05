@@ -2,7 +2,7 @@
 
 <!-- ═══════════════════════════════════════ HEADER ═══════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Siddharth%20Sharma&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20TinyML%20Researcher%20%7C%20IoT%20Security&descSize=16&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Siddharth%20Sharma&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20and%20Researcher&descSize=16&descAlignY=60&animation=fadeIn" />
 
 <br/>
 
@@ -23,13 +23,13 @@
       </a>
     </td>
     <td align="center" width="80">
-      <a href="https://x.com/sidd_sharma22">
+      <a href="https://x.com/sidd_sharma19">
         <img src="https://img.icons8.com/3d-fluency/64/x.png" width="48" height="48" alt="X"/>
         <br/><sub><b>X</b></sub>
       </a>
     </td>
     <td align="center" width="80">
-      <a href="https://instagram.com/sidd.sharma22">
+      <a href="https://instagram.com/sidd_sharma19">
         <img src="https://img.icons8.com/3d-fluency/64/instagram-new.png" width="48" height="48" alt="Instagram"/>
         <br/><sub><b>Instagram</b></sub>
       </a>
@@ -206,22 +206,6 @@ print(me)
 
 <img src="https://streak-stats.demolab.com/?user=sidd-sharma22&theme=tokyonight&hide_border=true&background=0d1117&stroke=7c3aed&ring=a78bfa&fire=ff9f43&currStreakNum=ffffff&sideNums=a78bfa&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=8b8fa8" />
 
-</div>
-
----
-
-## 📈 &nbsp;Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sidd-sharma22&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Siddharth's%20Contribution%20Graph" />
-</div>
-
----
-
-## ✍️ &nbsp;Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </div>
 
 ---
