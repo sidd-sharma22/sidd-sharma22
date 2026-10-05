@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://sidd-devfolio.vercel.app/">
+<a href="https://sidolio.me">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Sidd+%F0%9F%91%8B;B.Tech+CSE+%40+IIIT+Kottayam+%7C+Class+of+2028;Research+Intern+%40+ABV-IIITM+Gwalior+%F0%9F%94%AC;TinyML+%2B+IoT+Security+Researcher;Full-Stack+Dev+%7C+Next.js+%2B+FastAPI+%2B+PostgreSQL" alt="Typing SVG" />
 </a>
 
