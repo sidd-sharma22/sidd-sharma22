@@ -181,33 +181,6 @@ A C++ command-line utility for lossless text-file compression and decompression.
 
 ---
 
-<!-- ═══════════════════════════════════════ EXPERIENCE ═══════════════════════════════════════ -->
-
-## Leadership & Community
-
-### Photography Lead — Chitrachaya, IIIT Kottayam
-
-Lead the photography team, coordinate campus event coverage, mentor junior members, and contribute to visual storytelling for institute publications.
-
-| Role | Period |
-| :--- | :--- |
-| **Lead** | Aug 2026 – Present |
-| Sub-Lead | Sept 2025 – Aug 2026 |
-| Member | Oct 2024 – Sept 2025 |
-
-### Community Volunteer — MindQuest, IIIT Kottayam
-
-**Jan 2026 – Present**
-
-Support student well-being through peer workshops, mindfulness sessions, and awareness activities.
-
-### Honors & Awards
-
-- Gold Medal — Madhya Pradesh Tourism Quiz (September 2022).
-- First Prize — Debate Competition on the role of media in Indian democracy (November 2022).
-
----
-
 <!-- ═══════════════════════════════════════ TECH STACK ═══════════════════════════════════════ -->
 
 ## Technical Skills
