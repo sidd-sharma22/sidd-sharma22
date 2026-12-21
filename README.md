@@ -2,12 +2,12 @@
 
 <!-- ═══════════════════════════════════════ HEADER ═══════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Siddharth%20Sharma&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI/ML%20Engineer%20and%20Researcher&descSize=16&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Siddharth%20Sharma&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Research%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=60&animation=fadeIn" alt="Siddharth Sharma — AI/ML Research and Full-Stack Development" />
 
 <br/>
 
 <a href="https://sidolio.me">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Sidd+%F0%9F%91%8B;B.Tech+CSE+%40+IIIT+Kottayam+%7C+Class+of+2028;Research+Intern+%40+ABV-IIITM+Gwalior+%F0%9F%94%AC;TinyML+%2B+IoT+Security+Researcher;Full-Stack+Dev+%7C+Next.js+%2B+FastAPI+%2B+PostgreSQL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there%21+I%27m+Siddharth+Sharma;B.Tech+CSE+%40+IIIT+Kottayam+%7C+Class+of+2028;Former+Research+Intern+%40+ABV-IIITM+Gwalior;Research+Paper+Presenter+%7C+IEEE+ICIIS+2026;Machine+Learning+%7C+TinyML+%7C+IoT+Security;Full-Stack+Developer+%7C+Next.js+%2B+Python" alt="B.Tech CSE student, former research intern, conference paper presenter and full-stack developer" />
 </a>
 
 <br/><br/>
@@ -58,12 +58,13 @@
 <br/>
 
 <!-- METRICS PILLS -->
-<img src="https://komarev.com/ghpvc/?username=sidd-sharma22&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=sidd-sharma22&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/sidd-sharma22?style=for-the-badge&color=7c3aed&label=FOLLOWERS&logo=github" />
+<img src="https://img.shields.io/github/followers/sidd-sharma22?style=for-the-badge&color=7c3aed&label=FOLLOWERS&logo=github" alt="GitHub followers" />
 &nbsp;
-<img src="https://img.shields.io/badge/CGPA-7.69-a78bfa?style=for-the-badge&logo=graduation-cap" />
+<img src="https://img.shields.io/badge/CGPA-7.76-a78bfa?style=for-the-badge&logo=graduation-cap" alt="CGPA: 7.76 out of 10" />
 &nbsp;
+<img src="https://img.shields.io/badge/ICIIS_2026-Paper_Presented-7c3aed?style=for-the-badge" alt="Research paper presented at ICIIS 2026" />
 
 </div>
 
@@ -71,128 +72,177 @@
 
 <!-- ═══════════════════════════════════════ ABOUT ME ═══════════════════════════════════════ -->
 
-## 🧑‍💻 &nbsp;About Me
+## About Me
+
+I am a third-year Computer Science and Engineering student at **IIIT Kottayam (2024–2028)**, with interests in machine learning research and full-stack software development. I enjoy building practical software and exploring resource-efficient AI for real-world problems.
 
 ```python
 class SiddharthSharma:
     def __init__(self):
-        self.name        = "Siddharth Sharma"
-        self.alias       = "sidd-sharma22"
-        self.education   = "B.Tech CSE @ IIIT Kottayam  (2024 – 2028)  |  CGPA: 7.69"
-        self.location    = "Gwalior, MP → Kottayam, KL"
-        self.portfolio   = "https://www.sidolio.me"
+        self.name = "Siddharth Sharma"
+        self.education = "B.Tech CSE, IIIT Kottayam (2024–2028)"
+        self.location = "Gwalior, MP / Kottayam, Kerala, India"
+        self.portfolio = "https://www.sidolio.me"
 
-        self.currently_working_on = [
-            "Research Intern @ ABV-IIITM Gwalior — TinyML-based IDS for IoT/WSN (Smart Cities)",
-            "Full Stack Dev Intern @ DecodeLabs — StudyHub (FastAPI + React + Vercel)"
+        self.research_interests = [
+            "Machine Learning and Deep Learning",
+            "TinyML, Edge AI and IoT Security",
+            "Anomaly Detection and Adaptive Thresholding"
         ]
-        self.currently_learning = [
-            "Next.js App Router · FastAPI · Django · Scalable System Architecture",
-            "Edge AI · TinyML Deployment · Model Compression for MCUs"
+        self.currently_exploring = [
+            "TinyML hardware deployment and online adaptive thresholding",
+            "Full-stack systems and scalable web architectures"
         ]
         self.projects = {
-            "Khatu Shyam B2B Catalogue": "Next.js · React · Tailwind · Vercel",
-            "File Compression CLI Tool":  "C++ · Huffman Coding · DSA"
+            "KSTCO - eCommerce": "B2B e-commerce platform (in development)",
+            "ShikshaVid": "Hyperlocal tutor marketplace (prototype)",
+            "File Compression Tool": "C++ and Huffman coding"
         }
-        self.achievements = [
-            "JEE Mains 2024 — 96.46 Percentile (Top 4% nationally)",
-            "Sub-Lead @ Chitrachaya — Photography & Videography Club",
-            "Gold Medalist in MP Tourism Quiz",
-            "1st Place Inter-School Debate"
-        ]
-        self.languages = ["English (Professional)", "Hindi (Native)", "German (A1, CEFR)"]
+        self.leadership = "Photography Lead, Chitrachaya, IIIT Kottayam"
+        self.languages = ["Hindi", "English", "German (learning)"]
 
     def __str__(self):
-        return "I enjoy combining development, research, and creative media production 🎨"
+        return "Researching, building software, and learning continuously."
 
 me = SiddharthSharma()
 print(me)
-# → I enjoy combining development, research, and creative media production 🎨
 ```
+
+---
+
+<!-- ═══════════════════════════════════════ RESEARCH ═══════════════════════════════════════ -->
+
+## Research & Publications
+
+### Research Intern — ABV-IIITM Gwalior
+
+**May 16 – July 25, 2026** | Supervisor: Dr. G. Bhanu Chander
+
+- Developed and evaluated lightweight autoencoder-based intrusion detection models for resource-constrained IoT devices in smart city environments.
+- Built a research pipeline using exploratory data analysis, feature engineering, Random Forest feature selection, and Dense and Undercomplete Autoencoders.
+- Explored the trade-off between detection performance, model size, and computational efficiency for TinyML applications.
+
+### Conference Paper
+
+**TinyML-Based Intrusion Detection: A Comparative Study of Autoencoders for Smart City IoT Devices**
+
+*Authors: Siddharth Sharma, Santhos Kumar A, G. Bhanu Chander*
+
+**IEEE ICIIS 2026** — 20th International Conference on Industrial and Information Systems
+
+**Status:** Presented in December 2026; publication in the conference proceedings is pending.
+
+Submitted → Accepted → Camera-ready submission → **Presented** → Publication (pending)
+
+| Research metric | Reported result |
+| :--- | :--- |
+| Network flows processed | 2.2M+ |
+| Detection accuracy (Undercomplete Autoencoder) | 99.78% |
+| Trainable parameter reduction | ~35% (956 to 624) |
+| Serialized model size (Undercomplete Autoencoder) | 39.47 KB |
+| Measured inference latency during evaluation | 0.06 ms per sample |
+| Recall (Dense Autoencoder) | 100% |
+
+*These results reflect the reported experimental evaluation. Hardware deployment and online adaptive thresholding are directions for further research.*
+
+`Python` · `TensorFlow/Keras` · `scikit-learn` · `NumPy` · `Pandas` · `TinyML`
+
+---
+
+<!-- ═══════════════════════════════════════ PROJECTS ═══════════════════════════════════════ -->
+
+## Featured Projects
+
+### KSTCO - eCommerce
+
+<img src="https://img.shields.io/badge/Status-Under_Active_Development-b7791f?style=flat-square" alt="Under active development" />
+
+A B2B e-commerce platform under development for a sanitaryware wholesale distributor serving Gwalior and the Chambal region. The project combines a retailer-facing product catalog and ordering experience with an administrative dashboard for product, order, and inventory management. Authentication and online payment integration are also part of the ongoing development.
+
+**Stack:** `TypeScript` · `Next.js` · `Tailwind CSS` · `PostgreSQL` · `Supabase` · `Prisma` · `NextAuth` · `Cashfree`
+
+[Development Preview](https://kstco.vercel.app)
+
+### ShikshaVid
+
+<img src="https://img.shields.io/badge/Status-Under_Active_Development-b7791f?style=flat-square" alt="Under active development" />
+
+A hyperlocal tutor marketplace prototype designed to connect students and parents with nearby tutors. It focuses on location-based tutor discovery, filters, teacher profiles, and reviews, with a design that supports authentication, teacher verification, role-based access, and administrative moderation.
+
+**Stack:** `Next.js` · `Tailwind CSS` · `Node.js` · `Express.js` · `MongoDB` · `JWT` · `REST APIs`
+
+[View Prototype](https://shikshavid.vercel.app)
+
+### File Compression Tool
+
+A C++ command-line utility for lossless text-file compression and decompression. It uses Huffman coding to construct a frequency-based tree, generate efficient prefix codes, and reconstruct the original text. The tool demonstrated up to **40% storage reduction** on tested text datasets without data loss.
+
+**Stack:** `C++` · `Data Structures & Algorithms` · `Huffman Coding` · `Greedy Algorithms`
 
 ---
 
 <!-- ═══════════════════════════════════════ EXPERIENCE ═══════════════════════════════════════ -->
 
-## 💼 &nbsp;Experience & Projects
+## Leadership & Community
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Photography Lead — Chitrachaya, IIIT Kottayam
 
-### 🔬 &nbsp;Research Intern — ABV-IIITM Gwalior
-**May 2026 – Jul 2026 &nbsp;|&nbsp; On-site, Gwalior MP**
-> *Institute of National Importance (MoE), Supervisor: Dr. Bhanu Chander*
+Lead the photography team, coordinate campus event coverage, mentor junior members, and contribute to visual storytelling for institute publications.
 
-- Researching **Lightweight TinyML-based Intrusion Detection System** for IoT/WSN nodes in Smart City environments targeting resource-constrained devices
+| Role | Period |
+| :--- | :--- |
+| **Lead** | Aug 2026 – Present |
+| Sub-Lead | Sept 2025 – Aug 2026 |
+| Member | Oct 2024 – Sept 2025 |
 
-</td>
-<td width="50%" valign="top">
+### Community Volunteer — MindQuest, IIIT Kottayam
 
-### 🛠️ &nbsp;Full Stack Dev Intern — DecodeLabs
-**May 2026 – Jun 2026 &nbsp;|&nbsp; Remote**
-> *Govt. Registered Enterprise — Industrial Training Program*
+**Jan 2026 – Present**
 
-- Built **StudyHub** — a full-stack productivity web app with focus timers and study session tracking, deployed live on Vercel
-- Stack: `HTML5` · `CSS3` · `Responsive Design` · `FastAPI` · `PostgreSQL`
+Support student well-being through peer workshops, mindfulness sessions, and awareness activities.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Honors & Awards
 
-### 🏪 &nbsp;Khatu Shyam Trading — B2B Catalogue
-`Next.js` &nbsp; `React` &nbsp; `Tailwind CSS` &nbsp; `Vercel`
-
-- Digitized 100+ physical inventory items into a searchable, responsive B2B web catalogue
-- Optimized mobile-first UI for **50+ local retailers** in Gwalior
-
-</td>
-<td width="50%" valign="top">
-
-### 🗜️ &nbsp;File Compression CLI Tool
-`C++` &nbsp; `Huffman Coding` &nbsp; `DSA`
-
-- High-performance CLI for lossless text compression achieving up to **40% file size reduction** without data loss
-- Dynamic character-frequency engine generating optimal prefix codes
-
-</td>
-</tr>
-</table>
+- Gold Medal — Madhya Pradesh Tourism Quiz (September 2022).
+- First Prize — Debate Competition on the role of media in Indian democracy (November 2022).
 
 ---
 
 <!-- ═══════════════════════════════════════ TECH STACK ═══════════════════════════════════════ -->
 
-## ⚡ &nbsp;Tech Stack
+## Technical Skills
 
 <div align="center">
 
-### 🖥️ &nbsp;Languages
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,java&theme=dark" />
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&theme=dark" alt="Python, C++, C, Java, JavaScript, TypeScript" />
 
-### 🎨 &nbsp;Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" />
-
-### 🔧 &nbsp;Backend & APIs
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django&theme=dark" />
-
-### 🗄️ &nbsp;Databases
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" />
-
-### ☁️ &nbsp;Cloud, DevOps & Tools
-<img src="https://skillicons.dev/icons?i=vercel,gcp,git,github,linux,postman&theme=dark" />
-
-### 🤖 &nbsp;ML / AI / Data Science
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark" />
+### Machine Learning & Data Analysis
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="PyTorch, TensorFlow, scikit-learn" />
 
 <br/>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind CSS" />
+
+### Backend & APIs
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django&theme=dark" alt="Node.js, Express.js, FastAPI, Django" />
+
+### Databases & ORM
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,prisma&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Supabase, Prisma" />
+
+### Developer Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vercel,gcp&theme=dark" alt="Git, GitHub, Linux, Postman, Vercel, Google Cloud" />
+
+<br/>
+
+`SQL` · `REST APIs` · `Jupyter Notebook` · `Google Colab` · `MPI` · `OpenMP` · `Render`
 
 </div>
 
@@ -200,22 +250,20 @@ print(me)
 
 <!-- ═══════════════════════════════════════ GITHUB STATS ═══════════════════════════════════════ -->
 
-## 📊 &nbsp;GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=sidd-sharma22&theme=tokyonight&hide_border=true&background=0d1117&stroke=7c3aed&ring=a78bfa&fire=ff9f43&currStreakNum=ffffff&sideNums=a78bfa&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=8b8fa8" />
+<img src="https://streak-stats.demolab.com/?user=sidd-sharma22&theme=tokyonight&hide_border=true&background=0d1117&stroke=7c3aed&ring=a78bfa&fire=ff9f43&currStreakNum=ffffff&sideNums=a78bfa&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=8b8fa8" alt="Siddharth Sharma's GitHub contribution streak" />
 
 </div>
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+**Let's connect:** [Portfolio](https://www.sidolio.me/) · [LinkedIn](https://www.linkedin.com/in/sidd-sharma22) · [Email](mailto:siddharthsharma2219@gmail.com)
 
-*"The best way to predict the future is to build it."* — made with 💜 by Siddharth
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="" />
 
 </div>
